@@ -1,5 +1,4 @@
-# Welcome to the twQ103_1920-nba_goats_2-0 wiki!
-
+# NBA GOAT'S 2.0 PARA TODOS LOS BASQUETMANIATICOS
 
 ![](https://github.com/aigora/twQ103_1920-nba_goats_2-0/blob/master/logo.png)
 
@@ -63,7 +62,8 @@ Si se elige la opción 2. Esta parte sirve para que el usuario sea capaz de crea
 ![](https://github.com/aigora/twQ103_1920-nba_goats_2-0/blob/master/IMAGES/MENU%202.PNG)
 
 
-### MENU OESTE: Si escoges el Oeste se te muestran los 15 equipos de dicha conferencia, para que así el usuario no tenga problemas al escoger los equipos que se han clasificado. El programa te va pidiendo los 8 clasificados para los playoffs.
+### MENU OESTE
+Si escoges el Oeste se te muestran los 15 equipos de dicha conferencia, para que así el usuario no tenga problemas al escoger los equipos que se han clasificado. El programa te va pidiendo los 8 clasificados para los playoffs.
 Luego, cuando ya has escogido los 8 equipos, te muestran los emparejamientos dependiendo del orden de la clasificación que el usuario ha escrito anteriormente. Se escogen los vencedores, que van pasando de ronda hasta que solo queda tu campeón.
 cuando terminas de ver todas las rondas puedes volver al menu principal
 
